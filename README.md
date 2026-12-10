@@ -10,14 +10,10 @@ Desarrollada como trabajo final de la materia *Aplicaciones Móviles* (Tecnicatu
 
 <!-- Capturas: reemplazá por las tuyas (por ejemplo, en docs/screenshots/) -->
 <p align="center">
-  <img src="<img width="1358" height="667" alt="image" src="https://github.com/user-attachments/assets/2bdd260b-6ee9-4161-ab8c-78fded77beea" />
-" width="200" alt="Login" />
-  <img src="<img width="1366" height="677" alt="image" src="https://github.com/user-attachments/assets/5e7d83aa-9ddc-4cda-a913-651c1316c3d9" />
-" width="200" alt="Materias del docente" />
-  <img src="<img width="1359" height="666" alt="image" src="https://github.com/user-attachments/assets/fe2f1c5e-c4c3-413c-ad29-2ffce73efc99" />
-" width="200" alt="Planilla de asistencia" />
-  <img src="<img width="1361" height="681" alt="image" src="https://github.com/user-attachments/assets/107e830d-96ea-45c7-b280-b1ee9035950b" />
-" width="200" alt="Asistencia del estudiante" />
+  <img src="docs/screenshots/login.png" width="200" alt="Login" />
+  <img src="docs/screenshots/materias.png" width="200" alt="Materias del docente" />
+  <img src="docs/screenshots/asistencia.png" width="200" alt="Planilla de asistencia" />
+  <img src="docs/screenshots/mi-asistencia.png" width="200" alt="Asistencia del estudiante" />
 </p>
 
 ---
